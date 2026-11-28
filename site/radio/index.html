@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>radio — lizzy mcwired</title>
-<meta name="description" content="no boxes on algorythm radio, and girlypop radio — her own station, coming soon.">
+<meta name="description" content="no boxes, three episodes on algorythm radio — and girlypop radio, her own station, coming soon.">
 <meta name="theme-color" content="#0b0f12">
 <link rel="canonical" href="https://lizzymcwired.com/radio/">
 <meta property="og:title" content="radio — lizzy mcwired">
-<meta property="og:description" content="no boxes on algorythm radio, and girlypop radio — her own station, coming soon.">
+<meta property="og:description" content="no boxes, three episodes on algorythm radio — and girlypop radio, her own station, coming soon.">
 <meta property="og:image" content="https://lizzymcwired.com/assets/img/og-skyline.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -35,6 +35,19 @@
   [data-state="no-boxes"] .dial .f1, [data-state="girlypop"] .dial .f2{color:var(--ink)}
   [data-state="girlypop"] .dial i{left:75%}
   .station{max-width:40rem}
+  #no-boxes{max-width:none}
+  #no-boxes .lede{max-width:40rem}
+  .eps{list-style:none; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--sp-5) var(--sp-4); margin-top:var(--sp-4); max-width:48rem}
+  .ep.best{grid-column:1 / -1}
+  .ep-play{position:relative; display:block; width:100%; aspect-ratio:16/9; border-radius:var(--r-m); overflow:hidden; background:var(--surface); margin-bottom:.7rem}
+  .ep-play img{width:100%; height:100%; object-fit:cover; opacity:.85; transition:opacity var(--med) var(--ease), transform var(--med) var(--ease)}
+  .ep-play:hover img{opacity:1; transform:scale(1.02)}
+  .ep-btn{position:absolute; left:50%; top:50%; width:56px; height:56px; margin:-28px 0 0 -28px; border-radius:50%; display:grid; place-items:center; background:var(--accent); color:var(--accent-ink)}
+  .ep iframe{display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:var(--r-m); margin-bottom:.7rem}
+  .ep .mix-no{font-family:var(--f-mono); font-size:var(--t-xs); letter-spacing:.14em; text-transform:uppercase; color:var(--accent); display:block}
+  .ep h3{font-family:var(--f-voice); font-weight:400; font-style:italic; font-size:1.5rem; letter-spacing:0; text-transform:none; line-height:1.1; margin:.25rem 0 .1rem}
+  .ep.best h3{font-size:2rem}
+  @media (max-width:760px){ .eps{grid-template-columns:1fr} }
   .station p + p{margin-top:var(--sp-3)}
   @media (prefers-reduced-motion:reduce){ .dial i{transition:none} }
 </style>
@@ -116,10 +129,37 @@
       <div class="dial" aria-hidden="true" data-mt><span class="f1">algorythm radio</span><span class="f2">her own signal</span><i></i></div>
 
       <div class="station stack" id="no-boxes" data-mt>
-        <span class="eyebrow">on algorythm radio</span>
-        <p class="lede" style="color:var(--ink)">a segment about exactly what it sounds like: no genre boxes, no format, selections that follow the brain instead of the algorithm.</p>
-        <p class="dim">sets from the segment sit with the rest of the mixes.</p>
-        <p><a class="link" href="/mixes/">the mixes →</a></p>
+        <span class="eyebrow">algorythm radio · season one · on pause</span>
+        <p class="lede" style="color:var(--ink)">three episodes on algorythm radio, hosted by mr bruno jones. no genre boxes, no format — selections that follow the brain instead of the algorithm. the show is resting for now; the episodes aren't.</p>
+        <ol class="eps">
+          <li class="ep best">
+            <button class="ep-play" type="button" data-yt="JX3fW9vbVFs" aria-label="play no boxes episode 2">
+              <img src="https://i.ytimg.com/vi/JX3fW9vbVFs/hqdefault.jpg" width="480" height="360" loading="lazy" alt="">
+              <span class="ep-btn" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 14 14"><path d="M3.5 1.5v11l9-5.5z" fill="currentColor"/></svg></span>
+            </button>
+            <span class="mix-no">ep. 2 · her pick</span>
+            <h3>adhd house, french disco, hip hop &amp; electronic</h3>
+            <a class="link" href="https://youtu.be/JX3fW9vbVFs" target="_blank" rel="noopener">youtube ↗</a>
+          </li>
+          <li class="ep">
+            <button class="ep-play" type="button" data-yt="3ehKGkaSR50" aria-label="play no boxes episode 1">
+              <img src="https://i.ytimg.com/vi/3ehKGkaSR50/hqdefault.jpg" width="480" height="360" loading="lazy" alt="">
+              <span class="ep-btn" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 14 14"><path d="M3.5 1.5v11l9-5.5z" fill="currentColor"/></svg></span>
+            </button>
+            <span class="mix-no">ep. 1</span>
+            <h3>adhd house: tech, deep, tribalero &amp; disco</h3>
+            <a class="link" href="https://youtu.be/3ehKGkaSR50" target="_blank" rel="noopener">youtube ↗</a>
+          </li>
+          <li class="ep">
+            <button class="ep-play" type="button" data-yt="B1YGjcM4CmE" aria-label="play no boxes episode 3">
+              <img src="https://i.ytimg.com/vi/B1YGjcM4CmE/hqdefault.jpg" width="480" height="360" loading="lazy" alt="">
+              <span class="ep-btn" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 14 14"><path d="M3.5 1.5v11l9-5.5z" fill="currentColor"/></svg></span>
+            </button>
+            <span class="mix-no">ep. 3</span>
+            <h3>latin house meets adhd house</h3>
+            <a class="link" href="https://youtu.be/B1YGjcM4CmE" target="_blank" rel="noopener">youtube ↗</a>
+          </li>
+        </ol>
       </div>
 
       <div class="station stack" id="girlypop" hidden>
@@ -156,6 +196,7 @@
 
 <script src="/assets/js/site.js?v=sts2" defer></script>
 <script src="/assets/js/sky.js?v=sts2" defer></script>
+<script src="/assets/js/radio.js?v=sts2" defer></script>
 <script src="/assets/js/analytics.js?v=sts2" defer></script>
 </body>
 </html>
