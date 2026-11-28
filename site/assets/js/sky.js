@@ -28,8 +28,10 @@
     svg.innerHTML = out;
   });
 
-  var stage = document.querySelector('.stage.home');
+  var stage = document.querySelector('.stage.home') || document.querySelector('.band.stage');
   if (!stage) return;
+  var isHome = stage.classList.contains('home');
+  var base = stage.dataset.phase || null;   /* inner pages rest at their own hour */
 
   /* ---- the towers are the menu; each one is an hour of the night ---- */
   var PHASES = {
@@ -44,9 +46,10 @@
   var line = document.getElementById('phase-line');
   var lineDefault = line ? line.textContent : '';
   var gos = stage.querySelectorAll('[data-go]');
-  var current = null;
+  var current = base;
 
   function set(phase) {
+    phase = phase || base;
     if (phase === current) return;
     current = phase;
     if (phase) { stage.dataset.phase = phase; } else { delete stage.dataset.phase; }
@@ -79,7 +82,7 @@
   /* no hover on this device (phones, tablets): the night simply passes on its own, sunset to sunrise,
      and each tab lights up at its hour. stops the moment anything is touched. */
   var canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  if (!canHover && !reduce) {
+  if (isHome && !canHover && !reduce) {
     var step = -1;
     var tick = function () {
       if (!cycling) return;

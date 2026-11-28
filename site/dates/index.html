@@ -15,9 +15,9 @@
 <script>try{if(localStorage.getItem('lm-mode')==='low')document.documentElement.dataset.mode='low'}catch(e){}</script>
 <link rel="preload" href="/assets/fonts/syne-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/tokens.css?v=sts1">
-<link rel="stylesheet" href="/assets/css/sky.css?v=sts1">
-<link rel="stylesheet" href="/assets/css/base.css?v=sts1">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=sts2">
+<link rel="stylesheet" href="/assets/css/sky.css?v=sts2">
+<link rel="stylesheet" href="/assets/css/base.css?v=sts2">
 <link rel="icon" href="/assets/img/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 </head>
@@ -48,18 +48,41 @@
 </header>
 
 <main id="main">
-  <div class="band stage" aria-hidden="true">
+  <div class="band stage" data-phase="blue">
     <div class="photo" style="--fx:0.537">
     <picture><source type="image/avif" srcset="/assets/img/sky/skyline-1024.avif 1024w, /assets/img/sky/skyline-1600.avif 1600w, /assets/img/sky/skyline-2016.avif 2016w" sizes="max(100vw, 62rem)"><source type="image/webp" srcset="/assets/img/sky/skyline-1024.webp 1024w, /assets/img/sky/skyline-1600.webp 1600w, /assets/img/sky/skyline-2016.webp 2016w" sizes="max(100vw, 62rem)"><img class="shot" src="/assets/img/sky/skyline-1600.jpg" srcset="/assets/img/sky/skyline-1024.jpg 1024w, /assets/img/sky/skyline-1600.jpg 1600w, /assets/img/sky/skyline-2016.jpg 2016w" sizes="max(100vw, 62rem)" width="2016" height="1512" alt="" fetchpriority="high" decoding="async"></picture>
     <span class="grade"></span><span class="grade-add"></span><span class="sky sky-mul"></span><span class="sky sky-add"></span>
     <svg class="stars sky" viewBox="0 0 2016 1512" preserveAspectRatio="none" aria-hidden="true"></svg>
     <span class="moon"><span class="moon-veil"></span><span class="moon-halo"><i></i><i></i></span><span class="moon-tint"></span></span>
+    <span class="tl tl-glow" data-phase="golden" style="left:25.7%;top:50.66%"></span>
+    <span class="tl tl-dodge" data-phase="golden" style="left:22.87%;top:50.66%;width:5.5%;height:9.64%;clip-path:polygon(10.8% 0.7%,7.2% 10.3%,9.0% 14.5%,7.2% 73.8%,0.0% 79.3%,0.0% 99.3%,98.2% 99.3%,99.1% 36.6%,91.0% 35.2%,91.0% 3.4%,87.4% 1.4%,50.5% 0.0%)"></span>
+    <span class="tl tl-lift" data-phase="golden" style="left:22.87%;top:50.66%;width:5.5%;height:9.64%;clip-path:polygon(10.8% 0.7%,7.2% 10.3%,9.0% 14.5%,7.2% 73.8%,0.0% 79.3%,0.0% 99.3%,98.2% 99.3%,99.1% 36.6%,91.0% 35.2%,91.0% 3.4%,87.4% 1.4%,50.5% 0.0%)"></span>
+    <span class="tl tl-glow" data-phase="sunset" style="left:42.0%;top:45.77%"></span>
+    <span class="tl tl-dodge" data-phase="sunset" style="left:40.18%;top:45.77%;width:3.67%;height:14.83%;clip-path:polygon(29.7% 0.4%,24.3% 2.2%,25.7% 7.6%,23.0% 9.8%,23.0% 27.7%,27.0% 30.4%,12.2% 34.8%,14.9% 38.4%,12.2% 41.1%,12.2% 57.1%,0.0% 59.4%,0.0% 99.6%,95.9% 99.6%,97.3% 62.9%,90.5% 60.7%,89.2% 48.2%,82.4% 42.9%,85.1% 35.3%,74.3% 29.9%,70.3% 14.7%,73.0% 4.9%,70.3% 1.8%,62.2% 0.0%)"></span>
+    <span class="tl tl-lift" data-phase="sunset" style="left:40.18%;top:45.77%;width:3.67%;height:14.83%;clip-path:polygon(29.7% 0.4%,24.3% 2.2%,25.7% 7.6%,23.0% 9.8%,23.0% 27.7%,27.0% 30.4%,12.2% 34.8%,14.9% 38.4%,12.2% 41.1%,12.2% 57.1%,0.0% 59.4%,0.0% 99.6%,95.9% 99.6%,97.3% 62.9%,90.5% 60.7%,89.2% 48.2%,82.4% 42.9%,85.1% 35.3%,74.3% 29.9%,70.3% 14.7%,73.0% 4.9%,70.3% 1.8%,62.2% 0.0%)"></span>
     <span class="tl tl-glow" data-phase="blue" style="left:53.7%;top:52.45%"></span>
     <span class="tl tl-dodge" data-phase="blue" style="left:51.79%;top:52.45%;width:3.52%;height:8.15%;clip-path:polygon(38.0% 0.0%,26.8% 5.7%,25.4% 41.5%,21.1% 43.9%,15.5% 43.1%,8.5% 45.5%,8.5% 92.7%,0.0% 94.3%,0.0% 99.2%,97.2% 99.2%,95.8% 70.7%,93.0% 68.3%,97.2% 61.8%,95.8% 35.8%,98.6% 34.1%,93.0% 13.8%,95.8% 1.6%,91.5% 0.0%)"></span>
     <span class="tl tl-lift" data-phase="blue" style="left:51.79%;top:52.45%;width:3.52%;height:8.15%;clip-path:polygon(38.0% 0.0%,26.8% 5.7%,25.4% 41.5%,21.1% 43.9%,15.5% 43.1%,8.5% 45.5%,8.5% 92.7%,0.0% 94.3%,0.0% 99.2%,97.2% 99.2%,95.8% 70.7%,93.0% 68.3%,97.2% 61.8%,95.8% 35.8%,98.6% 34.1%,93.0% 13.8%,95.8% 1.6%,91.5% 0.0%)"></span>
-    <span class="here" style="left:53.7%;top:52.45%">7:50 pm</span>
+    <span class="tl tl-glow" data-phase="midnight" style="left:65.23%;top:46.83%"></span>
+    <span class="tl tl-dodge" data-phase="midnight" style="left:64.43%;top:46.83%;width:2.19%;height:13.77%;clip-path:polygon(43.2% 0.0%,36.4% 1.0%,40.9% 6.2%,31.8% 9.6%,31.8% 13.0%,25.0% 14.9%,11.4% 15.4%,2.3% 18.3%,0.0% 95.2%,4.5% 99.5%,97.7% 99.5%,97.7% 18.8%,93.2% 16.3%,70.5% 14.4%,61.4% 1.4%)"></span>
+    <span class="tl tl-lift" data-phase="midnight" style="left:64.43%;top:46.83%;width:2.19%;height:13.77%;clip-path:polygon(43.2% 0.0%,36.4% 1.0%,40.9% 6.2%,31.8% 9.6%,31.8% 13.0%,25.0% 14.9%,11.4% 15.4%,2.3% 18.3%,0.0% 95.2%,4.5% 99.5%,97.7% 99.5%,97.7% 18.8%,93.2% 16.3%,70.5% 14.4%,61.4% 1.4%)"></span>
+    <span class="tl tl-spire" data-phase="midnight" style="left:65.15%;top:42.6%;width:.16%;height:4.3%"></span>
+    <span class="tl tl-glow" data-phase="dawn" style="left:79.0%;top:52.18%"></span>
+    <span class="tl tl-dodge" data-phase="dawn" style="left:74.06%;top:52.18%;width:6.55%;height:8.02%;clip-path:polygon(96.2% 3.3%,93.2% 0.8%,86.4% 0.0%,62.9% 1.7%,57.6% 5.0%,56.8% 11.6%,54.5% 14.0%,48.5% 10.7%,43.9% 11.6%,40.9% 14.0%,40.9% 19.0%,34.1% 24.8%,28.8% 24.8%,22.0% 28.1%,20.5% 31.4%,21.2% 49.6%,16.7% 55.4%,8.3% 53.7%,0.0% 48.8%,0.0% 99.2%,97.7% 99.2%,97.7% 72.7%,99.2% 68.6%,97.7% 66.9%)"></span>
+    <span class="tl tl-lift" data-phase="dawn" style="left:74.06%;top:52.18%;width:6.55%;height:8.02%;clip-path:polygon(96.2% 3.3%,93.2% 0.8%,86.4% 0.0%,62.9% 1.7%,57.6% 5.0%,56.8% 11.6%,54.5% 14.0%,48.5% 10.7%,43.9% 11.6%,40.9% 14.0%,40.9% 19.0%,34.1% 24.8%,28.8% 24.8%,22.0% 28.1%,20.5% 31.4%,21.2% 49.6%,16.7% 55.4%,8.3% 53.7%,0.0% 48.8%,0.0% 99.2%,97.7% 99.2%,97.7% 72.7%,99.2% 68.6%,97.7% 66.9%)"></span>
+    <span class="tl tl-glow" data-phase="sunrise" style="left:86.8%;top:54.17%"></span>
+    <span class="tl tl-dodge" data-phase="sunrise" style="left:85.37%;top:54.17%;width:2.87%;height:6.03%;clip-path:polygon(82.8% 0.0%,6.9% 4.4%,1.7% 6.6%,1.7% 98.9%,96.6% 98.9%,96.6% 4.4%)"></span>
+    <span class="tl tl-lift" data-phase="sunrise" style="left:85.37%;top:54.17%;width:2.87%;height:6.03%;clip-path:polygon(82.8% 0.0%,6.9% 4.4%,1.7% 6.6%,1.7% 98.9%,96.6% 98.9%,96.6% 4.4%)"></span>
+    <nav class="towers" aria-label="the skyline">
+      <a class="pin" href="/music/" data-go="golden" style="--x:25.7;--y:50.66;--stem:0.0203;--dx:-0.0283;--tw:0.0550;--th:0.0964"><span class="pin-time">6:40 pm</span><span class="pin-name">music</span><i class="pin-stem"></i><i class="pin-hit"></i></a>
+      <a class="pin" href="/mixes/" data-go="sunset" style="--x:42.0;--y:45.77;--stem:0.0135;--dx:-0.0182;--tw:0.0367;--th:0.1483"><span class="pin-time">7:15 pm</span><span class="pin-name">mixes</span><i class="pin-stem"></i><i class="pin-hit"></i></a>
+      <a class="pin is-on" href="/dates/" data-go="blue" aria-current="page" style="--x:53.7;--y:52.45;--stem:0.0189;--dx:-0.0191;--tw:0.0352;--th:0.0815"><span class="pin-time">7:50 pm</span><span class="pin-name">dates</span><i class="pin-stem"></i><i class="pin-hit"></i></a>
+      <a class="pin" href="/radio/" data-go="midnight" style="--x:65.23;--y:42.6;--stem:0.0099;--dx:-0.0080;--tw:0.0219;--th:0.1800"><span class="pin-time">12:00 am</span><span class="pin-name">radio</span><i class="pin-stem"></i><i class="pin-hit"></i></a>
+      <a class="pin" href="/lab/" data-go="dawn" style="--x:79.0;--y:52.18;--stem:0.0225;--dx:-0.0494;--tw:0.0655;--th:0.0802"><span class="pin-time">4:30 am</span><span class="pin-name">the lab</span><i class="pin-stem"></i><i class="pin-hit"></i></a>
+      <a class="pin" href="/about/" data-go="sunrise" style="--x:86.8;--y:54.17;--stem:0.0153;--dx:-0.0143;--tw:0.0287;--th:0.0603"><span class="pin-time">6:10 am</span><span class="pin-name">about</span><i class="pin-stem"></i><i class="pin-hit"></i></a>
+    </nav>
     </div>
-    <span class="grain"></span>
+    <span class="grain" aria-hidden="true"></span>
   </div>
   <section class="container page-head">
     <span class="eyebrow">7:50 pm · <span lang="es">hora azul</span></span>
@@ -109,9 +132,9 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=sts1" defer></script>
-<script src="/assets/js/sky.js?v=sts1" defer></script>
-<script src="/assets/js/events.js?v=sts1" defer></script>
-<script src="/assets/js/analytics.js?v=sts1" defer></script>
+<script src="/assets/js/site.js?v=sts2" defer></script>
+<script src="/assets/js/sky.js?v=sts2" defer></script>
+<script src="/assets/js/events.js?v=sts2" defer></script>
+<script src="/assets/js/analytics.js?v=sts2" defer></script>
 </body>
 </html>

@@ -136,13 +136,24 @@ p{max-width:62ch}
   content:""; position:absolute; inset:0; pointer-events:none;
   background:linear-gradient(180deg, color-mix(in srgb,var(--bg) 62%,transparent) 0%, transparent 24%, transparent 66%, var(--bg) 100%);
 }
-/* "you are here": the hour, pinned to this page's tower */
-.here{
-  position:absolute; transform:translate(-50%,-100%); display:flex; flex-direction:column; align-items:center; gap:.4rem;
-  font-family:var(--f-mono); font-size:.625rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink); white-space:nowrap;
+/* every tower in the band is still a link: hover previews its hour, click goes there */
+.band .photo{top:calc(var(--h) * -.24)}
+.band .towers{position:absolute; inset:0; z-index:3; pointer-events:none}
+.band .pin{
+  position:absolute; left:calc(var(--x) * 1%); top:calc(var(--y) * 1%); transform:translate(-50%,-100%);
+  display:flex; flex-direction:column; align-items:center; pointer-events:auto;
+  padding:.4rem .5rem 0; min-width:4.5rem; min-height:44px; text-align:center; text-decoration:none; color:var(--ink); white-space:nowrap;
+  opacity:.55; transition:opacity var(--med) var(--ease), color var(--med) var(--ease);
 }
-.here::after{content:""; width:1px; height:calc(var(--w) * .022); background:linear-gradient(180deg, currentColor, transparent); opacity:.8}
-[data-phase="golden"] .here, [data-phase="sunrise"] .here{color:#17120e}
+.band .pin:hover, .band .pin:focus-visible, .band .pin.is-on{opacity:1}
+.band .pin-time{font-family:var(--f-mono); font-size:.5625rem; letter-spacing:.1em; text-transform:uppercase; opacity:.75}
+.band .pin-name{font-family:var(--f-word); font-weight:700; font-size:.6875rem; letter-spacing:.1em; text-transform:uppercase; margin-top:.15rem}
+.band .pin-stem{display:block; width:1px; height:calc(var(--w) * var(--stem)); margin-top:.4rem; background:linear-gradient(180deg, currentColor, transparent); opacity:.75}
+.band .pin-hit{position:absolute; top:100%; left:calc(50% + var(--dx) * var(--w)); width:calc(var(--tw) * var(--w)); height:calc(var(--th) * var(--h))}
+.band .pin:focus-visible{outline:1px solid currentColor; outline-offset:2px; border-radius:6px}
+.band[data-phase="golden"] .pin, .band[data-phase="sunrise"] .pin{color:#17120e}
+/* phones: the skyline is too cropped for six links; the menu button does it */
+@media (max-width:899px){ .band .towers{display:none} }
 
 .page-head{position:relative; margin-top:calc(var(--sp-6) * -1); padding-bottom:var(--sp-5)}
 .page-head .lede{margin-top:var(--sp-3); max-width:46ch}
