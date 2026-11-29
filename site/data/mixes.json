@@ -1,15 +1,16 @@
 {
-  "_edit_me": "the mixes page renders these in order. 'sc' is the soundcloud track URL. first one is the featured mix everywhere.",
+  "_edit_me": "the mixes page renders these in order. 'sc' is the soundcloud track URL. the first one is the featured mix everywhere (the home play button + the moon). optional 'start' = seconds into the mix the home player jumps to (267 = 4:27).",
   "mixes": [
+    {
+      "title": "tech house hidden gems",
+      "sc": "https://soundcloud.com/lizbeth-marquez-358898478/tech-house-hidden-gems",
+      "blurb": "the deep cuts set. tracks that deserve bigger rooms.",
+      "start": 267
+    },
     {
       "title": "venice beach pop up",
       "sc": "https://soundcloud.com/lizbeth-marquez-358898478/venice-beach-pop-up",
       "blurb": "recorded live at the venice beach pop-up. open air, zero ceiling."
-    },
-    {
-      "title": "tech house hidden gems",
-      "sc": "https://soundcloud.com/lizbeth-marquez-358898478/tech-house-hidden-gems",
-      "blurb": "the deep cuts set. tracks that deserve bigger rooms."
     },
     {
       "title": "adhd mashup",

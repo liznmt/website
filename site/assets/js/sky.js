@@ -136,7 +136,7 @@
   var titleEl = playBtn.querySelector('.play-title');
   var labelEl = playBtn.querySelector('.play-label');
   var slot = dock.querySelector('.dock-frame');
-  var featured = { title: playBtn.dataset.title, sc: playBtn.dataset.sc };
+  var featured = { title: playBtn.dataset.title, sc: playBtn.dataset.sc, start: +playBtn.dataset.start || 0 };
   var frame = null, widget = null;
 
   fetch('/data/mixes.json').then(function (r) { return r.json(); }).then(function (d) {
@@ -168,7 +168,10 @@
       if (!frame || !window.SC || !window.SC.Widget) return;
       widget = window.SC.Widget(frame);
       var E = window.SC.Widget.Events;
+      var jumped = false;
       widget.bind(E.READY, function () { widget.isPaused(function (paused) { setPlaying(!paused); }); });
+      /* jump to the chosen moment (mixes.json "start") the first time it actually plays */
+      widget.bind(E.PLAY, function () { if (!jumped && featured.start) { jumped = true; widget.seekTo(featured.start * 1000); } });
       widget.bind(E.PLAY, function () { setPlaying(true); });
       widget.bind(E.PAUSE, function () { setPlaying(false); });
       widget.bind(E.FINISH, function () { setPlaying(false); });
